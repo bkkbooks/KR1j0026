@@ -54,8 +54,8 @@ markers:
   - {type: punctuation, offset: 53, content: /, id: KR1j0026_krp_001-bkkpn31}
   - {type: punctuation, offset: 57, content: /, id: KR1j0026_krp_001-bkkpn32}
   - {type: variant, offset: 60, length: 1, content: 指, SBCK: 􅃌}
+  - {type: punctuation, offset: 61, content: ), id: KR1j0026_krp_001-bkkpn1}
   body:
-  - {type: punctuation, offset: 0, content: ), id: KR1j0026_krp_001-bkkpn1}
   - {type: 'kr:newline', offset: 0, content: '
 
       ', id: KR1j0026_krp_001-bkkkrnewl1}
@@ -1789,4 +1789,4 @@ markers:
 
       ', id: KR1j0026_krp_001-bkkkrnewl183}
   back: []
-hash: sha256:5dae62421ff14f80069095ca4186c679da5b5a01b8262f6b5c3a318487b6cec1
+hash: sha256:6618a1b3e11bb92b4246e7ee76827f6daaf29d9becf1b57e0e6594ca8546ae3d
